@@ -12,5 +12,6 @@ wallpaper_path="${wallpaper_path/#\~/$HOME}"
 if [ -f "$wallpaper_path" ]; then
   ln -sf "$wallpaper_path" "$wallpaper_cache"
   awww img "$wallpaper_cache"
-  matugen image "$wallpaper_cache" --source-color-index 0
+  sleep 0.05
+  matugen image "$wallpaper_cache" --source-color-index 0 >> /tmp/matugen.log 2>&1
 fi

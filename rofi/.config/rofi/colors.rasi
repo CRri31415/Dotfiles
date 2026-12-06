@@ -1,13 +1,13 @@
 *
 {
 	wallpaper-path: url("/tmp/current-wallpaper", height);
-	primary: #80d5d4;
-	on-primary: #003737;
-	secondary: #b0cccb;
-	on-secondary: #1b3434;
-	surface: #0e1514;
-	on-surface: #dde4e3;
-	tertiary: #b3c8e8;
-	on-tertiary: #1c314b;
-	outline: #889392;
+	primary: #9fd49b;
+	on-primary: #073910;
+	secondary: #b9ccb4;
+	on-secondary: #253423;
+	surface: #10140f;
+	on-surface: #e0e4db;
+	tertiary: #a1ced5;
+	on-tertiary: #00363c;
+	outline: #8c9388;
 }

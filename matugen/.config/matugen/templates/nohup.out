@@ -1,0 +1,7 @@
+[33m  WARN[0m: [31mQuickshell was built against Qt 6.11.2 but the system has updated to Qt 6.12.1 without rebuilding the package. This is likely to cause crashes, so the quickshell package must be rebuilt.
+
+[32m  INFO[0m: Launching config: "/home/user/.config/quickshell/shell.qml"
+[32m  INFO[0m: Shell ID: "574199ac68bbb74a6ff279d77a5b16d5" Path ID "574199ac68bbb74a6ff279d77a5b16d5"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/pkoat3kpt/log.qslog"
+[32m  INFO[0m: Configuration Loaded
+[33m  WARN[0m: Could not load icon "input-keyboard-symbolic" at size QSize(100, 100) from request

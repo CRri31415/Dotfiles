@@ -1,0 +1,15 @@
+border-size=2
+border-radius=8
+
+anchor=top-right
+width=350
+margin=20
+padding=10
+layer=overlay
+
+icons=1
+max-icon-size=48
+sort=-time
+default-timeout=4000
+
+include=~/.config/mako/mako-colors

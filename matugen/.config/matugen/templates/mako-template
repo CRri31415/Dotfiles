@@ -1,0 +1,10 @@
+background-color={{colors.surface.default.hex}}dd
+text-color={{colors.on_surface.default.hex}}
+border-color={{colors.primary.default.hex}}
+progress-color=over {{colors.surface_container_highest.default.hex}}
+
+[urgency=high]
+background-color={{colors.primary.default.hex}}
+text-color={{colors.on_primary.default.hex}}
+border-color={{colors.secondary.default.hex}}
+default-timeout=0

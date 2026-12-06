@@ -1,10 +1,10 @@
 local M = {
-	primary = "#80d5d4",
+	primary = "#9fd49b",
 	shadow = "#000000",
-	outline = "#889392",
-	outline_variant = "#3f4948",
-	surface = "#0e1514",
-	on_primary = "#003737",
+	outline = "#8c9388",
+	outline_variant = "#424940",
+	surface = "#10140f",
+	on_primary = "#073910",
 }
 
 return M

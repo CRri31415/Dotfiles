@@ -83,6 +83,7 @@ hl.config({
       brightness = 1.3,
       contrast = 1.05,
       vibrancy = 0.1,
+      variant = "haze",
       
       xray = false,
       ignore_opacity = true,

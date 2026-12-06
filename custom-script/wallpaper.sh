@@ -15,5 +15,5 @@ done | rofi -dmenu)
 selected_path=$(find "$wallpaper_dir" -type f -name "$selected.*" | head -n 1)
 
 if [ -n "$selected_path" ]; then
-  $HOME/dotfiles/custom-script/wallpaper-change.sh "$selected_path"
+  setsid -f $HOME/dotfiles/custom-script/wallpaper-change.sh "$selected_path" >/dev/null 2>&1
 fi
