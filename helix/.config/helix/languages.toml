@@ -9,6 +9,10 @@ command = "clangd"
 args = ["--header-insertion=never", "--fallback-style=none"]
 
 [[language]]
+name = "gas"
+file-types = ["asm", "s", "S"]
+
+[[language]]
 name = "python"
 scope = "source.python"
 file-types = ["py"]

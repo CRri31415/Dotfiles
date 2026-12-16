@@ -220,6 +220,22 @@ hl.window_rule({
 
   no_focus = true,
 })
+hl.window_rule({
+  name = "fix-kakaotalk",
+  match = {
+    class = "steam_proton",
+    title = "(^$)+|(카카오톡)+",
+    xwayland = true,
+    initial_class = "steam_proton",
+    initial_title = "(^$)+|(카카오톡)+",
+    fullscreen = false,
+  },
+
+  no_initial_focus = true,
+  workspace = "5",
+  suppress_event = "activatefocus",
+})
+
 
 for i = 1, 5 do
   hl.workspace_rule({workspace = i, persistent = true})
